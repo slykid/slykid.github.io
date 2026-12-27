@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "f5fbac11a89db1ba",
+        "id": "b813ebf1f592752b",
         "type": "tabs",
         "children": [
           {
-            "id": "250e94127230b28d",
+            "id": "5b53fa7e8f86364c",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -167,8 +167,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -178,9 +177,12 @@
       "daily-notes:오늘의 일일 노트 열기": false,
       "templates:템플릿 삽입": false,
       "command-palette:명령어 팔레트 열기": false,
-      "bases:새 베이스 생성하기": false
+      "bases:새 베이스 생성하기": false,
+      "github-sync:Sync with Remote": false
     }
   },
-  "active": "250e94127230b28d",
-  "lastOpenFiles": []
+  "active": "5b53fa7e8f86364c",
+  "lastOpenFiles": [
+    "README.md"
+  ]
 }

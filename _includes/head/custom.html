@@ -3,3 +3,8 @@
 <!-- insert favicons. use https://realfavicongenerator.net/ -->
 
 <!-- end custom head snippets -->
+
+<!-- 수식(LaTeX): 글 front matter에 mathjax: true 를 넣은 경우에만 로드 -->
+{% if page.mathjax %}
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+{% endif %}

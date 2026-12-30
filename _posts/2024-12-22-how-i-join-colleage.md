@@ -1,10 +1,10 @@
 ```yaml
 ---
 layout: single
-title: "[회고록] 대학원 입학을 준비하며
+title: "[회고록] 대학원 입학을 준비하며"
 excerpt: ""
 date: 2024-12-22 16:00:00 +0900
-last_modified_at: 2026-12-22s 16:00:00 +0900
+last_modified_at: 2026-12-22 16:00:00 +0900
 categories:
   - retrospect
 toc: true

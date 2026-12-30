@@ -1,13 +1,15 @@
+```yaml
 ---
 layout: single
 title: "[회고록] 대학원 입학을 준비하며
 excerpt: ""
-date: 2024-12-25 16:00:00 +0900
-last_modified_at: 2026-12-28 16:00:00 +0900
+date: 2024-12-22 16:00:00 +0900
+last_modified_at: 2026-12-22s 16:00:00 +0900
 categories:
   - retrospect
 toc: true
 ---
+```
 
 오늘은 최근에 원하는 학과로 대학원에 입학하게 되서, 그에 대한 준비과정을 정리하고 도움이 되는 글을 써볼까합니다. 
 
